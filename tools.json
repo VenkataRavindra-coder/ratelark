@@ -18,7 +18,7 @@
   "cat": "getpaid",
   "icon": "receipt",
   "size": "m",
-  "sample": "$1,728 due"
+  "sample": "$1,440 due"
  },
  {
   "slug": "markup-margin",
@@ -46,7 +46,7 @@
   "cat": "tax",
   "icon": "landmark",
   "size": "s",
-  "sample": "$22,289 to set aside"
+  "sample": "$22,456 to set aside"
  },
  {
   "slug": "ppp-pricing-calculator",

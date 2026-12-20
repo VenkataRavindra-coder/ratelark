@@ -48,32 +48,28 @@ h1 em{font-style:normal;color:var(--y)}
 .foot{position:relative;z-index:3;max-width:1240px;margin:0 auto;padding:1.6rem 1.25rem 2.4rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.2rem;font-size:.85rem;color:var(--muted)}
 .foot a{text-decoration:none}.foot a:hover{color:#fff}
 @media (max-width:820px){
- .nav{grid-template-columns:1fr auto}.links{display:none}
- .hero-mark{top:0;width:min(260px,66vw)}
- /* mixed vh+px, not pure vh: on short phones (SE-size and shorter) pure vh collapses this
-    gap to ~0; the fixed px floor guarantees clearance from the logo mark (capped ~211px
-    tall) regardless of viewport height. Same fix as the desktop wide-but-short block above. */
- .ghost{top:calc(8vh + 235px)}
- /* the ghost wordmark's font-size grows with vw up to this breakpoint's 820px edge (no cap
-    until ~885px viewport width), so .copy's clearance must grow with vw too, not just vh --
-    otherwise wide-but-short-in-the-mobile-sense windows (e.g. 820x960) overlap. */
- .copy{padding-top:calc(18vw + 340px)}
+ /* brand, Tools menu and buttons share one row */
+ .nav{grid-template-columns:1fr auto auto;gap:.9rem}.links{display:none}
+ /* compact hero so the headline and both buttons show without scrolling on a phone.
+    Logo height is at most 155px; the wordmark's line box is 14.9vw tall, so the copy
+    clears both at any width up to 820px. */
+ .hero-mark{top:0;width:min(190px,44vw)}
+ .ghost{top:160px;font-size:17.5vw}
+ .copy{padding-top:calc(14.9vw + 176px)}
  .hud{display:none}
  .arc{width:90vw}.arc.l{left:-72vw}.arc.r{right:-72vw}
 }
+@media (max-width:400px){.navr .pill{display:none}}
 /* wide-but-short desktop windows (windowed browser, laptop with chrome, ultrawide monitors):
    the hud stats and hero copy are positioned with vh offsets that assume a tall viewport, so on
    a short one they collide with each other and with the ghost wordmark. Fall back to the same
    compact treatment already used below 820px wide. */
 @media (max-height:960px) and (min-width:821px){
- .hero-mark{top:0;width:min(220px,32vw)}
- /* fixed px, not vh: the logo above is a fixed ~220px wide (so a fixed ~180px tall) in this
-    range regardless of viewport height, so its clearance below must be fixed too. The ghost
-    wordmark's font-size is capped at 19rem (304px) once viewport width exceeds ~885px, giving
-    a line box of ~258px (304 * .85 line-height) -- so it always runs from .ghost's top down to
-    roughly top + 258px, whatever the viewport height. .copy must clear that. */
- .ghost{top:295px}
- .copy{padding-top:585px}
+ /* fixed px, not vh: logo about 122px tall, wordmark line box about 129px tall, and the copy
+    clears both, so the headline and buttons fit on a 720px-high laptop screen. */
+ .hero-mark{top:0;width:150px}
+ .ghost{top:128px;font-size:9.5rem}
+ .copy{padding-top:266px}
  .hud{display:none}
 }
 

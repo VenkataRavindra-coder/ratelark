@@ -48,6 +48,11 @@ their language.
 Edit `hourkit.html` (tools, text, translations), then run `build.py` again.
 The single file also works on its own if you open it in a browser.
 
+When content changes, also bump `CONTENT_UPDATED` near the top of `build.py` (it sets the sitemap dates).
+
+Before publishing, run `python3 tests/check_site.py`. It opens every page in a real browser and checks
+homepage examples, links, sitemap, wording and phone layout. GitHub runs it on every pull request.
+
 ## Known limits
 
 - Translations were machine-written and have not been reviewed by native speakers.
