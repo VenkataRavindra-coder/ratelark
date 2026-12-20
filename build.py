@@ -183,8 +183,12 @@ HUB_DESC = {
 def icon_svg(name, size=22):
     return ('<svg viewBox="0 0 24 24" width="%d" height="%d" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>'
             % (size, size, ICONS.get(name, ICONS['file'])))
-TODAY = datetime.date.today().isoformat()
-TODAY = datetime.date.today().isoformat()
+# Date shown to search engines as each page's last change. Bump it when content changes, not on every build,
+# so rebuilding the same source always gives the same files.
+CONTENT_UPDATED = '2026-12-20'
+# Change this only when the privacy policy text itself changes.
+PRIVACY_UPDATED = '2026-10-12'
+TODAY = CONTENT_UPDATED
 SEL = ('.tab,.cur>span,h1,h2,.head p,.l,.hint,.mini,dt,.lbl,.note,summary,'
        '.about p,details p,.btn,.suf,option,footer p,.howto li,.note-box p')
 
@@ -1648,7 +1652,7 @@ write('index.html', f"""<!doctype html>
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="RateLark">
 <meta property="og:title" content="RateLark: free tools for freelancers">
-<meta property="og:description" content="Price your work, send the invoice, set aside the tax. Seven free tools in 9 languages.">
+<meta property="og:description" content="Price your work, send the invoice, set aside the tax. {len(REG)} free tools in {len(LANGS)} languages.">
 <meta property="og:url" content="{BASE}/">
 <meta property="og:image" content="{BASE}/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -1725,7 +1729,7 @@ write('privacy/index.html', f"""<!doctype html><html lang="en"><head>
 </head>
 <body>
 <h1>Privacy</h1>
-<p>Last updated {TODAY}.</p>
+<p>Last updated {PRIVACY_UPDATED}.</p>
 <h2>What you type stays on your device</h2>
 <p>RateLark's calculators run entirely in your browser. The numbers, names and invoice details you enter are never sent to us or to anyone else.</p>
 <h2>What is stored in your browser</h2>

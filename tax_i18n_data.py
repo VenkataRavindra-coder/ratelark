@@ -64,7 +64,7 @@ TAX_I18N = {
       ('Ist das dasselbe wie ein 1099-Steuerrechner?',
        'Ja. Freelancer und selbstständige Auftragnehmer, die 1099-Formulare erhalten, zahlen Steuern über die Selbstständigensteuer plus geschätzte vierteljährliche Zahlungen — genau das berechnet dieses Tool. Es spielt keine Rolle, ob Ihr Einkommen von einem einzigen 1099-NEC oder mehreren stammt — geben Sie einfach Ihren gesamten Nettogewinn für das Jahr ein.'),
       ('Ist das eine Steuerberatung?',
-       'Nein. Es handelt sich um eine Schätzung zur Planung. Die Staatssteuer ist nur enthalten, wenn du sie in den eingegebenen Einkommensteuersatz eingerechnet hast — der Rechner ermittelt von sich aus keine bundesstaatenspezifische Zahl. Sie berücksichtigt außerdem nicht den Standardabzug und Steuergutschriften, nutze sie daher als Rücklagen-Richtwert, nicht als Steuererklärung — ein Steuerberater kann dir sagen, was du tatsächlich schuldest.'),
+       'Nein. Es handelt sich um eine Schätzung zur Planung. Die Staatssteuer ist nur enthalten, wenn Sie sie in den eingegebenen Einkommensteuersatz eingerechnet haben — der Rechner ermittelt von sich aus keine bundesstaatenspezifische Zahl. Die Schätzung berücksichtigt außerdem nicht den Standardabzug und Steuergutschriften, nutzen Sie sie daher als Rücklagen-Richtwert, nicht als Steuererklärung — ein Steuerberater kann Ihnen sagen, was Sie tatsächlich schulden.'),
     ]),
   'hi': dict(
     title='अमेरिका फ्रीलांस और 1099 टैक्स कैलकुलेटर (सेल्फ-एम्प्लॉयमेंट टैक्स, 2026)',
@@ -115,16 +115,16 @@ TAX_I18N = {
     title='Kalkulator Pajak 1099 untuk Freelancer AS (Pajak Wiraswasta, 2026)',
     faq_h2='Cara kerja pajak wiraswasta',
     desc='Kalkulator pajak 1099 gratis untuk freelancer dan kontraktor independen di AS. Hitung pajak wiraswasta dan berapa yang harus disisihkan setiap kuartal.',
-    intro='Hitung pajak wiraswasta federal atas keuntungan freelance 1099-mu, ditambah perkiraan kasar untuk disisihkan sebagai pajak penghasilan, dan lihat berapa yang harus disisihkan setiap kuartal.',
+    intro='Hitung pajak wiraswasta federal atas keuntungan freelance 1099 Anda, ditambah perkiraan kasar untuk disisihkan sebagai pajak penghasilan, dan lihat berapa yang harus disisihkan setiap kuartal.',
     faqs=[
       ('Berapa besar pajak wiraswasta di tahun 2026?',
-       'Pajak wiraswasta adalah 15,3% dari 92,35% laba bersih wiraswastamu: 12,4% Social Security hingga batas upah $184.500, ditambah 2,9% Medicare tanpa batas atas. Kamu tidak berkewajiban membayar pajak wiraswasta jika penghasilan bersihmu di bawah $400.'),
+       'Pajak wiraswasta adalah 15,3% dari 92,35% laba bersih wiraswasta Anda: 12,4% Social Security hingga batas upah $184.500, ditambah 2,9% Medicare tanpa batas atas. Anda tidak berkewajiban membayar pajak wiraswasta jika penghasilan bersih Anda di bawah $400.'),
       ('Kapan pembayaran pajak perkiraan tahun 2026 jatuh tempo?',
        'Untuk tahun kalender 2026: 15 April, 15 Juni, dan 15 September 2026, lalu 15 Januari 2027. Pembayaran dianggap tepat waktu jika dilakukan pada hari kerja berikutnya saat tanggal jatuh pada akhir pekan atau hari libur.'),
       ('Apakah ini sama dengan kalkulator pajak 1099?',
-       'Ya. Freelancer dan kontraktor independen yang menerima formulir 1099 membayar pajak melalui pajak wiraswasta ditambah pembayaran perkiraan triwulanan, yang persis dihitung oleh kalkulator ini. Tidak masalah apakah penghasilanmu berasal dari satu 1099-NEC atau beberapa — cukup masukkan total laba bersih tahunanmu.'),
+       'Ya. Freelancer dan kontraktor independen yang menerima formulir 1099 membayar pajak melalui pajak wiraswasta ditambah pembayaran perkiraan triwulanan, yang persis dihitung oleh kalkulator ini. Tidak masalah apakah penghasilan Anda berasal dari satu 1099-NEC atau beberapa — cukup masukkan total laba bersih tahunan Anda.'),
       ('Apakah ini nasihat pajak?',
-       'Tidak. Ini adalah perkiraan untuk perencanaan. Pajak negara bagian hanya ikut terhitung jika kamu sudah memasukkannya ke dalam tarif pajak penghasilan yang kamu isi — kalkulator ini tidak menghitung angka khusus per negara bagian dengan sendirinya. Perhitungan ini juga tidak memperhitungkan potongan standar dan kredit pajak, jadi gunakan sebagai panduan penyisihan dana, bukan sebagai laporan pajak — akuntan dapat memberi tahu berapa sebenarnya yang kamu wajib bayar.'),
+       'Tidak. Ini adalah perkiraan untuk perencanaan. Pajak negara bagian hanya ikut terhitung jika Anda sudah memasukkannya ke dalam tarif pajak penghasilan yang Anda isi — kalkulator ini tidak menghitung angka khusus per negara bagian dengan sendirinya. Perhitungan ini juga tidak memperhitungkan potongan standar dan kredit pajak, jadi gunakan sebagai panduan penyisihan dana, bukan sebagai laporan pajak — akuntan dapat memberi tahu berapa sebenarnya yang Anda wajib bayar.'),
     ]),
  },
  'uk': {
@@ -222,15 +222,15 @@ TAX_I18N = {
   'id': dict(
     title='Kalkulator Pajak Wiraswasta Inggris (2026/27)',
     faq_h2='Cara kerja perkiraan ini',
-    desc='Hitung pajak penghasilan dan National Insurance Kelas 4 atas keuntungan wiraswastamu untuk 2026/27.',
-    intro='Hitung pajak penghasilan dan National Insurance Kelas 4 atas keuntungan wiraswastamu untuk tahun pajak 2026/27, dan lihat berapa yang harus disisihkan.',
+    desc='Hitung pajak penghasilan dan National Insurance Kelas 4 atas keuntungan wiraswasta Anda untuk 2026/27.',
+    intro='Hitung pajak penghasilan dan National Insurance Kelas 4 atas keuntungan wiraswasta Anda untuk tahun pajak 2026/27, dan lihat berapa yang harus disisihkan.',
     faqs=[
       ('Berapa tarif National Insurance Kelas 4 untuk 2026/27?',
        '6% atas keuntungan antara £12.570 dan £50.270, dan 2% di atasnya. Ini di luar pajak penghasilan; National Insurance Kelas 2 tidak termasuk dalam kalkulator ini.'),
       ('Kapan saya membayar tagihan Self Assessment saya?',
        'Saldo tahun pajak jatuh tempo pada 31 Januari. Jika HMRC meminta payments on account, jatuh temponya adalah 31 Januari dan 31 Juli, biasanya masing-masing setengah dari tagihan tahun sebelumnya.'),
       ('Apakah ini nasihat pajak?',
-       'Tidak. Ini hanya perkiraan untuk tujuan perencanaan. Akuntan dapat memberi tahu persis berapa yang kamu wajib bayar dan mengonfirmasi tanggal pembayaranmu.'),
+       'Tidak. Ini hanya perkiraan untuk tujuan perencanaan. Akuntan dapat memberi tahu persis berapa yang Anda wajib bayar dan mengonfirmasi tanggal pembayaran Anda.'),
     ]),
  },
  'ca': {
@@ -328,15 +328,15 @@ TAX_I18N = {
   'id': dict(
     title='Kalkulator Pajak Wiraswasta Kanada (2026)',
     faq_h2='Cara kerja perkiraan ini',
-    desc='Hitung pajak federal, CPP, dan pajak provinsi atas penghasilan wiraswastamu untuk 2026.',
-    intro='Hitung pajak penghasilan federal dan kontribusi CPP wiraswasta atas penghasilan 2026-mu, ditambah tarif provinsi yang kamu masukkan.',
+    desc='Hitung pajak federal, CPP, dan pajak provinsi atas penghasilan wiraswasta Anda untuk 2026.',
+    intro='Hitung pajak penghasilan federal dan kontribusi CPP wiraswasta atas penghasilan 2026 Anda, ditambah tarif provinsi yang Anda masukkan.',
     faqs=[
       ('Berapa banyak CPP yang dibayar wiraswasta di tahun 2026?',
-       '11,9% atas penghasilan antara $3.500 dan $74.600 (dasar ditambah peningkatan CPP pertama), ditambah 8% atas penghasilan antara $74.600 dan $85.000 (CPP2). Wiraswasta membayar baik bagian karyawan maupun pemberi kerja, dan setengah dari yang kamu bayarkan dikurangkan dari penghasilanmu untuk keperluan pajak.'),
+       '11,9% atas penghasilan antara $3.500 dan $74.600 (dasar ditambah peningkatan CPP pertama), ditambah 8% atas penghasilan antara $74.600 dan $85.000 (CPP2). Wiraswasta membayar baik bagian karyawan maupun pemberi kerja, dan setengah dari yang Anda bayarkan dikurangkan dari penghasilan Anda untuk keperluan pajak.'),
       ('Kapan pajakku jatuh tempo?',
-       'Individu wiraswasta memiliki waktu hingga 15 Juni 2026 untuk melapor, tetapi saldo terutang untuk 2025 tetap jatuh tempo pada 30 April 2026. Jika kamu harus membayar secara angsuran, tanggal jatuh tempo yang biasa adalah 15 Maret, 15 Juni, 15 September, dan 15 Desember.'),
+       'Individu wiraswasta memiliki waktu hingga 15 Juni 2026 untuk melapor, tetapi saldo terutang untuk 2025 tetap jatuh tempo pada 30 April 2026. Jika Anda harus membayar secara angsuran, tanggal jatuh tempo yang biasa adalah 15 Maret, 15 Juni, 15 September, dan 15 Desember.'),
       ('Apakah ini nasihat pajak?',
-       'Tidak. Ini adalah perkiraan perencanaan yang tidak memperhitungkan EI, GST/HST, sistem terpisah Quebec, dan sebagian besar kredit di luar jumlah pribadi dasar. Akuntan atau CRA dapat mengonfirmasi persis berapa yang kamu wajib bayar.'),
+       'Tidak. Ini adalah perkiraan perencanaan yang tidak memperhitungkan EI, GST/HST, sistem terpisah Quebec, dan sebagian besar kredit di luar jumlah pribadi dasar. Akuntan atau CRA dapat mengonfirmasi persis berapa yang Anda wajib bayar.'),
     ]),
  },
  'au': {
@@ -434,15 +434,15 @@ TAX_I18N = {
   'id': dict(
     title='Kalkulator Pajak Sole Trader Australia (2026-27)',
     faq_h2='Cara kerja perkiraan ini',
-    desc='Hitung pajak penghasilan dan Medicare levy atas penghasilan sole trader-mu untuk 2026-27.',
-    intro='Hitung pajak penghasilan dan Medicare levy atas penghasilan sole trader-mu untuk tahun penghasilan 2026-27, dan lihat berapa yang harus disisihkan.',
+    desc='Hitung pajak penghasilan dan Medicare levy atas penghasilan sole trader Anda untuk 2026-27.',
+    intro='Hitung pajak penghasilan dan Medicare levy atas penghasilan sole trader Anda untuk tahun penghasilan 2026-27, dan lihat berapa yang harus disisihkan.',
     faqs=[
       ('Berapa tarif pajak penduduk untuk 2026-27?',
        'Tidak ada pajak untuk $18.200 pertama, 15% hingga $45.000, 30% hingga $135.000, 37% hingga $190.000, dan 45% di atasnya, ditambah Medicare levy 2% atas penghasilan kena pajak. Pengurangan Medicare levy untuk berpenghasilan rendah tidak termasuk di sini.'),
       ('Kapan angsuran PAYG jatuh tempo?',
        'Untuk sole trader kuartalan: 28 Oktober, 28 Februari, 28 April, dan 28 Juli, masing-masing mencakup kuartal yang baru saja berakhir.'),
       ('Apakah ini nasihat pajak?',
-       'Tidak. Ini adalah perkiraan perencanaan yang tidak memperhitungkan tunjangan seperti LITO, pembayaran kembali HELP, biaya tambahan Medicare levy, dan GST. Periksa dengan ATO atau akuntan untuk kewajiban pastimu.'),
+       'Tidak. Ini adalah perkiraan perencanaan yang tidak memperhitungkan tunjangan seperti LITO, pembayaran kembali HELP, biaya tambahan Medicare levy, dan GST. Periksa dengan ATO atau akuntan untuk kewajiban pasti Anda.'),
     ]),
  },
 }
